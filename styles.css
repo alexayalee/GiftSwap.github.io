@@ -1,0 +1,141 @@
+:root {
+  --cream:      #FDF6EC;
+  --gold:       #C8952A;
+  --gold-pale:  #FBF0D0;
+  --ruby:       #D4522A;
+  --charcoal:   #3D2E1E;
+  --mocha:      #8B6A4A;
+  --border:     #E8D5B8;
+  --ff-display: 'Playfair Display', serif;
+  --ff-body:    'DM Sans', sans-serif;
+}
+
+body {
+  font-family: var(--ff-body);
+  background-color: var(--cream);
+  color: var(--charcoal);
+}
+
+.text-gold { color: var(--gold); }
+.text-ruby { color: var(--ruby); }
+.text-mocha { color: var(--mocha); }
+
+/* SPLASH SCREEN (Basado en tu código) */
+.splash-screen {
+  position: fixed; inset: 0; z-index: 9999;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #1A1410, #2C1A0E);
+  text-align: center;
+}
+/* SPLASH SCREEN LOGO */
+.splash-logo {
+  width: 200px; 
+  height: auto;
+  margin-bottom: 1px;
+}
+
+/* HEADER / NAV-BAR LOGO */
+.header-logo {
+  width: 200px; 
+  height: auto;
+  margin-bottom: 5px;
+}
+.splash-title { font-family: var(--ff-display); font-size: 4rem; color: #F4C842; margin: 0; }
+.splash-loader { width: 200px; height: 3px; background: rgba(255,255,255,0.1); margin: 2rem auto; }
+.loader-bar { height: 100%; background: var(--gold); width: 0; animation: load 1.5s forwards; }
+@keyframes load { to { width: 100%; } }
+
+.app-hidden { display: none; }
+.app-visible { display: block; animation: fadeIn 0.8s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* CARDS PREMIUM */
+.gs-card {
+  background: #FEFCF8;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.gs-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--mocha);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.gs-input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #FFF;
+  outline: none;
+}
+
+/* BOTONES */
+.gs-btn-primary {
+  background: linear-gradient(135deg, var(--gold), #E0A830);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-budget {
+  flex: 1;
+  border: 1px solid var(--border);
+  background: white;
+  padding: 5px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+/* DRAG & DROP REQUISITO 11 */
+.drop-zone-premium {
+  min-height: 150px;
+  background: var(--cream);
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.drag-item {
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 5px;
+  cursor: grab;
+}
+
+.drag-over {
+  background: var(--gold-pale) !important;
+  border-color: var(--gold) !important;
+}
+
+.exclusion-badge {
+  background: var(--ruby);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+}
+
+/* RESULTADOS (Requisito 10) */
+.sorteo-results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.res-card {
+  background: var(--charcoal);
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
