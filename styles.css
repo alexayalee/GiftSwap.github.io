@@ -43,7 +43,14 @@ body {
 .splash-title { font-family: var(--ff-display); font-size: 4rem; color: #F4C842; margin: 0; }
 .splash-loader { width: 200px; height: 3px; background: rgba(255,255,255,0.1); margin: 2rem auto; }
 .loader-bar { height: 100%; background: var(--gold); width: 0; animation: load 1.5s forwards; }
-.splash-btn {border-radius: 10%; background-color: #F4C842;  padding: 5px; font-family: var(--ff-display); font-size: 1rem;}
+.splash-btn { 
+  background: linear-gradient(135deg, var(--gold), #E0A830);
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;}
 @keyframes load { to { width: 100%; } }
 
 .app-hidden { display: none; }
@@ -141,3 +148,4 @@ body {
   text-align: center;
 
 }
+
